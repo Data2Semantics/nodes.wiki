@@ -1,5 +1,7 @@
 This page accompanies the paper _Compression as a fast measure of motif relevance_. It describes which parts of the paper correspond to which classes, how to run the experiment, and where to get the data.
 
+
+## Code
 Most of the code used in the paper resides in the nodes library. If you want to reproduce the experiments precisly, you should check out revision 0aa2f354. Other, I recommend the latest version.
 
  * The code for the motif model, and the three null models can be found in the class [org.nodes.models.MotifModel](https://github.com/Data2Semantics/nodes/blob/master/nodes/src/main/java/org/nodes/models/MotifModel.java). The function sizeBeta(...) corresponds to the degree-sequence model. The other functions use the names from the paper.
@@ -17,3 +19,8 @@ If you decide to use this code in any way, please don't hesitate to ask me any q
 
 I hope to make this code more user friendly in the future, but these instructions should be enough to get you started if you're interested. 
 
+## Data
+
+Most data comes from the [Koblenz network collection](http://konect.uni-koblenz.de/networks/). By the name used in the paper and the network connections, you should be able to find the correct files. They can be read with the methods in [org.nodes.data.Data](https://github.com/Data2Semantics/nodes/blob/master/nodes/src/main/java/org/nodes/data/Data.java)
+
+A few of the datasets from the paper can also be loaded directly using the class [org.nodes.data.Examples](https://github.com/Data2Semantics/nodes/blob/master/nodes/src/main/java/org/nodes/data/Examples.java).
