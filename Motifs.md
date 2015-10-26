@@ -15,9 +15,11 @@ The experiments can be found in the repository [Lilian-experimental](https://git
 
 These experiments were run using an experimental workflow system called [ducktape](https://github.com/Data2Semantics/ducktape), which is no longer supported. I would not recommend using it for this. Instead, it's probably easiest to copy/paste the code and tweak it as needed. 
 
-If you decide to use this code in any way, please don't hesitate to ask me any questions on p "at" peterbloem "dot" nl, on @pbloemesquire on twitter, or by opening a ticket here on github.
+Python script to produce the plots shown in the paper can he found [here](https://github.com/pbloem/Lilian-experimental/tree/master/lilian-experimental/src/main/resources/scripts/motifs). These plots use the csv and edgelist files produced by the java experiments.
 
-I hope to make this code more user friendly in the future, but these instructions should be enough to get you started if you're interested. 
+I hope to make this code more user friendly in the future, but these instructions should be enough to get you started if you're interested. If you have trouble with anything, please don't hesitate to ask me any questions on p "at" peterbloem "dot" nl, on @pbloemesquire on twitter, or by opening a ticket here on github.
+
+
 
 ## Data
 
